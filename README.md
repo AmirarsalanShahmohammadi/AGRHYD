@@ -197,7 +197,8 @@ Maize is only an example: the model can be run for any crop type except rice, gi
 If you use AGRHYD, please cite both the model paper and the software:
 
 > Shahmohammadi, A., & Tamea, S. (2026). A two-soil-layer agro-hydrological model for irrigation requirements: Evaluation and trends in the Po River basin. Agricultural Water Management, 338, 110887. https://doi.org/10.1016/j.agwat.2026.110887
-> Shahmohammadi, A. (2026). AGRHYD: a spatially distributed agro-hydrological model (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25539979
+
+> Shahmohammadi, A., & Tamea, S. (2026). AGRHYD: a spatially distributed agro-hydrological model (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25539979
 
 ---
 
