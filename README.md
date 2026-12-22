@@ -1,5 +1,5 @@
 # AGRHYD
-
+https://doi.org/10.5281/zenodo.25539979
 **AGRHYD** is a spatially distributed agro-hydrological model that simulates the daily soil water balance of agricultural land, crop evapotranspiration, crop water stress and irrigation requirements on a regular grid. It is built on the FAO-56 crop coefficient approach and supports both the single and the dual crop coefficient method.
 
 For a full description of the model, see 
