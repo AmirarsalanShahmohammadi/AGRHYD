@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use AGRHYD, please cite the paper below."
-title: "A two-soil-layer agro-hydrological model for irrigation requirements: Evaluation and trends in the Po River basin"
+title: "AGRHYD: a two-soil-layer agro-hydrological model"
 type: software
 authors:
   - family-names: "Shahmohammadi"
@@ -12,6 +12,7 @@ version: "1.0.0"
 date-released: "2026-12-22"
 license: MIT
 repository-code: "https://github.com/AmirarsalanShahmohammadi/AGRHYD"
+doi: "10.5281/zenodo.25539979"
 keywords:
   - agro-hydrology
   - soil water balance
@@ -20,7 +21,7 @@ keywords:
   - FAO-56
 preferred-citation:
   type: article
-  title: "<full title of the AGRHYD paper>"
+  title: "A two-soil-layer agro-hydrological model for irrigation requirements: Evaluation and trends in the Po River basin"
   authors:
     - family-names: "Shahmohammadi"
       given-names: "Amirarsalan"
