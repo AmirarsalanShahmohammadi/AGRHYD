@@ -1,0 +1,21 @@
+# User configuration (copy config_template.json to config.json and edit it)
+config.json
+
+# Model outputs and run logs
+output/
+run_logs/
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

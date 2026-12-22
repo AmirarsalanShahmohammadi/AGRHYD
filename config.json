@@ -1,0 +1,91 @@
+{
+  "paths": {
+    "temperature": {
+      "dir_tmax": "data/input/temperature/tmax",
+      "dir_tmin": "data/input/temperature/tmin",
+      "dir_tmean": "data/input/temperature/tmean",
+      "dir_tdew": "data/input/temperature/tdew"
+    },
+    "radiation": {
+      "dir_net_solar_radiation": "data/input/radiation/net_solar_radiation"
+    },
+    "precipitation": {
+      "dir_daily_P": "data/input/precipitation"
+    },
+    "wind": {
+      "dir_wind_speed_2m": "data/input/wind/wind_speed_2m"
+    },
+    "altitude": {
+      "dir_DEM": "data/input/DEM"
+    },
+    "model_outputs": {
+      "model_output_dir": "output",
+      "dir_ET0_out": "output/ET0",
+      "dir_RH_out": "output/RHmin",
+      "dir_RaTOA_out": "output/RaTOA",
+      "dir_deficit_out": "output/Deficit",
+      "dir_TAW_out": "output/TAW",
+      "dir_RAW_out": "output/RAW",
+      "dir_percolation_out": "output/Percolation",
+      "dir_ks_out": "output/Ks",
+      "dir_ETc_out": "output/ETc",
+      "dir_E_out": "output/E",
+      "dir_ET_out": "output/ET",
+      "dir_Tr_out": "output/TR",
+      "dir_sm_out": "output/SM_sub",
+      "dir_smtop_out": "output/SM_top",
+      "dir_season_tp_out": "output/TP",
+      "dir_water_blue_out": "output/Watb",
+      "dir_water_green_out": "output/Watg",
+      "dir_ireq_out": "output/Ireq/example_irrigated_maize",
+      "dir_EWreq_out": "output/EWreq",
+      "dir_kc_out": "output/Kc"
+    },
+    "soil": {
+      "dir_tetfc": "data/input/soil/tetfc",
+      "dir_tetcrt": "data/input/soil/tetcrt",
+      "dir_tetwp": "data/input/soil/tetwp",
+      "dir_tetsat": "data/input/soil/tetsat",
+      "dir_s_c_content": "data/input/soil/sand_clay_content"
+    },
+    "crops": {
+      "kc_val_local": "data/input/crops/kc_local",
+      "raster_kc_val_local": "data/input/crops/kc_local/rasters"
+    }
+  },
+  "outputs": {
+    "save_variables": {
+      "ET": false,
+      "E_bare": false,
+      "Tr": false,
+      "ireq": true,
+      "final_wc_sub": false,
+      "final_wc_top": false,
+      "total_sm_sub": false,
+      "total_sm_top": false,
+      "ks_daily": false,
+      "deficit": false,
+      "percolation": false,
+      "rtzn_recharge": false,
+      "p_season": false,
+      "water_blue": false,
+      "water_green": false,
+      "ewreq": false,
+      "kc_values": false
+    }
+  },
+  "years_range": {
+    "s_year": 1991,
+    "e_year": 1991
+  },
+  "datasource": "SPHERE",
+  "project": "SPHERE",
+  "ET0_method": "HRG",
+  "crop": [
+    "maize"
+  ],
+  "kc_calc": 2,
+  "irri": 2,
+  "interception": 1,
+  "return_2_dorm": true
+}
